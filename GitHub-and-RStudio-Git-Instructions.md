@@ -12,11 +12,14 @@
      * Installation does not seem to be need  “RSA key for SSH”
   * RStudio's version control features are tied to the use of Projects
   * Create a new project based our remote CCB GitHub repository
-    * Execute/open the New Project command (from the Project menu)
-    * Choose to create a new project from Version Control
-    * Choose Git
+    * Create a new project
+      * --> File --> New Project...
+    * Choose "Version Control"
+    * Choose "Git"
     * Provide the repository URL, https://github.com/mcSamuelDataSci/CACommunityBurden, (and other appropriate options)
-    * click Create Project
+    * Fill in a meaningful "Project Directory Name", perhaps "CCB"
+    * Make sure you are creating this project in a logical sub-directory, perhaps "myProjects" or something 
+    * click "Create Project"
   * Add user name and email to R-Git in the "command window"
     * Ben or Michael, need to add instructions for this
  
