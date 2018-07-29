@@ -2,20 +2,22 @@
 
 * Get setup to use Git with RStudio (selected/edited instructions from https://support.rstudio.com/hc/en-us/articles/200532077?version=1.1.453&mode=desktop):
   *  install Git using the appropriate method for your platform (probably Windows) here: http://git-scm.com/downloads
-  *  activate Git on your system:
+  *  activate Git in RStudio on your system:
+     * Open R Studio
      * Go to Global Options (from the Tools menu)
      * Click Git/SVN
      * Click Enable version control interface for RStudio projects
      * If necessary, enter the path for your Git executable where provided
        * probably in a folder like:  c:\Users\YOURUSERNASME\AppData\Local\Programs\Git\bin
-     * Do not seem to be need  “RSA key for SSH”
+     * Installation does not seem to be need  “RSA key for SSH”
   * RStudio's version control features are tied to the use of Projects
-  * to creating a new project based our remote CCB Git repository
+  * Create a new project based our remote CCB GitHub repository
     * Execute/open the New Project command (from the Project menu)
     * Choose to create a new project from Version Control
     * Choose Git
-    * Provide the repository URL, https://github.com/mcSamuelDataSci/CACommunityBurden, (and other appropriate options) and then click Create Project
-  * Add user name email to R-Git
+    * Provide the repository URL, https://github.com/mcSamuelDataSci/CACommunityBurden, (and other appropriate options)
+    * click Create Project
+  * Add user name and email to R-Git in the "command window"
     * Ben or Michael, need to add instructions for this
  
 ***
