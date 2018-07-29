@@ -7,9 +7,9 @@
      * Go to Global Options (from the Tools menu)
      * Click Git/SVN
      * Click Enable version control interface for RStudio projects
-     * If necessary, enter the path for your Git executable where provided
-       * probably in a folder like:  c:\Users\YOURUSERNASME\AppData\Local\Programs\Git\bin
-     * Installation does not seem to be need  “RSA key for SSH”
+     * If necessary, enter the path for your Git executable file in the box provided
+       * it is probably in a folder like:  c:\Users\YOURUSERNASME\AppData\Local\Programs\Git\bin
+     * As far as I can tell, ignore the "SVN Executable" and “SSH RSA Key" boxes
   * RStudio's version control features are tied to the use of Projects
   * Create a new project based our remote CCB GitHub repository
     * Create a new project
