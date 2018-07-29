@@ -20,8 +20,9 @@
     * Fill in a meaningful "Project Directory Name", perhaps "CCB"
     * Make sure you are creating this project in a logical sub-directory, perhaps "myProjects" or something 
     * click "Create Project"
-  * Add user name and email to R-Git in the "command window"
-    * Ben or Michael, need to add instructions for this
+  * Add/edit user name and email to R-Git in the "command window"
+    * git config --global user.email "email@example.com"
+    * git config --global user.name "Mona Lisa"
  
 ***
  
