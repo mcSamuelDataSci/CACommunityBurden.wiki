@@ -21,9 +21,10 @@
     * Make sure you are creating this project in a logical sub-directory, perhaps "myProjects" or something 
     * click "Create Project"
  
- * to "Activate" git with this project
-   * Tools --> Version Control --> Project Setup
-   * Select Git ->  
+ * to "Activate" git with a new project when needed
+   * Open that project
+   * _Tools_ --> _Version Control_ --> _Project Setup_
+   * Select _Git/SVN_ ->  from "Version Control System" select _Git_  -->
 
  * Add/edit user name and email to R-Git in the "_command window_"
     * git config --global user.email "email@example.com"
