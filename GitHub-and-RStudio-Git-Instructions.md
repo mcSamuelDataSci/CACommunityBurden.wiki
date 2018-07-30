@@ -17,7 +17,7 @@
     * Choose "Version Control"
     * Choose "Git"
     * Provide the repository URL, https://github.com/mcSamuelDataSci/CACommunityBurden, (and other appropriate options)
-    * Fill in a meaningful "Project Directory Name", perhaps "CCB"
+    * Name the "Project Directory Name" "_0.CBD_"
     * Make sure you are creating this project in a logical sub-directory, perhaps "myProjects" or something 
     * click "Create Project"
   * Add/edit user name and email to R-Git in the "_command window_"
