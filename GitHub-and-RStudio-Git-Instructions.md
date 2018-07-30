@@ -21,7 +21,7 @@
     * Make sure you are creating this project in a logical sub-directory, perhaps "myProjects" or something 
     * click "Create Project"
  
- * to "Activate" git with a new project when needed
+ * to "Activate" git with a new project if needed
    * Open that project
    * _Tools_ --> _Version Control_ --> _Project Setup_
    * Select _Git/SVN_ ->  from "Version Control System" select _Git_  -->
