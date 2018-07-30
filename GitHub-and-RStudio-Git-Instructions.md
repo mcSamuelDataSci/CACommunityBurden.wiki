@@ -20,10 +20,17 @@
     * Name the "Project Directory Name" "_0.CBD_"
     * Make sure you are creating this project in a logical sub-directory, perhaps "myProjects" or something 
     * click "Create Project"
-  * Add/edit user name and email to R-Git in the "_command window_"
+ 
+ * to "Activate" git with this project
+   * Tools --> Version Control --> Project Setup
+   * Select Git ->  
+
+ * Add/edit user name and email to R-Git in the "_command window_"
     * git config --global user.email "email@example.com"
     * git config --global user.name "Mona Lisa"
  
+  
+
 ***
  
   * To avoid having to enter login and password when, committing and pushing from RStudio to GitHub: Install credential manager: https://github.com/Microsoft/Git-Credential-Manager-for-Windows/releases/download/v1.16.2/GCMW-1.16.2.exe
