@@ -18,7 +18,7 @@
     * Choose "Git"
     * Provide the repository URL, https://github.com/mcSamuelDataSci/CACommunityBurden, (and other appropriate options)
     * Name the "Project Directory Name" "_0.CBD_"
-    * For most CDPH folks create this project right off your "h:" drive (rather than in a subfolder). For all others, good to create this in any in "top level" (i.e. a "root" directory) location, like "c:" or "h:". It **can** be another logical sub-directory (i.e. folder) like  "myProjects" or something, but putting it in a "root" location will help simplify sharing. 
+    * CDPH staff should create this project right off your "h:" drive (rather than in a subfolder). For all others, good to create this in any in "top level" (i.e. a "root" directory) location, like "c:" or "h:". It **can** be another logical sub-directory (i.e. folder) like  "myProjects" or something, but putting it in a "root" location will help simplify sharing. 
     * click "Create Project"
  
  * to "Activate" git with a new project if needed
