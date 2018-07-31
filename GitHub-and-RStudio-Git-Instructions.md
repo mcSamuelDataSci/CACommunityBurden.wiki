@@ -26,7 +26,7 @@
    * _Tools_ --> _Version Control_ --> _Project Setup_
    * Select _Git/SVN_ ->  from "Version Control System" select _Git_  -->
 
- * Add/edit user name and email to R-Git in the "_command window_"
+ * Add/edit your user name and email to RStudio-Git in the "_command window_". Access a command window via the "terminal" tab next to the "Console" tab
     * git config --global user.email "email@example.com"
     * git config --global user.name "Mona Lisa"
  
