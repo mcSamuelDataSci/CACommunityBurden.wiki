@@ -18,7 +18,7 @@
     * Choose "Git"
     * Provide the repository URL, https://github.com/mcSamuelDataSci/CACommunityBurden, (and other appropriate options)
     * Name the "Project Directory Name" "_0.CBD_"
-    * Make sure you are creating this project in a logical sub-directory, perhaps "myProjects" or something 
+    * Create this project in a "root" directory, like "h:" or "c:". It can be another logical sub-directory like  "myProjects" or something, but putting it in a "root" location will help simplify sharing. 
     * click "Create Project"
  
  * to "Activate" git with a new project if needed
