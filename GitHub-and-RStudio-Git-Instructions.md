@@ -13,8 +13,7 @@
   * RStudio's version control features are tied to the use of Projects
   * Create a new project based our remote CCB GitHub repository
     * Create a new project
-      * --> File --> New Project...
-    * Choose "Version Control"
+      * --> File --> New Project --> then choose _**"Version Control"**_
     * Choose "Git"
     * Provide the repository URL, https://github.com/mcSamuelDataSci/CACommunityBurden, (and other appropriate options)
     * Name the "Project Directory Name" "_0.CBD_"
