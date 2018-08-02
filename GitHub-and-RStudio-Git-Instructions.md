@@ -1,4 +1,5 @@
 * Create a GitHub account at https://github.com/
+* Michael needs to add you as a collaborator before everything below will work
 
 * Get setup to use Git with RStudio (selected/edited instructions from https://support.rstudio.com/hc/en-us/articles/200532077?version=1.1.453&mode=desktop):
   *  install Git using the appropriate method for your platform (probably Windows) here: http://git-scm.com/downloads
