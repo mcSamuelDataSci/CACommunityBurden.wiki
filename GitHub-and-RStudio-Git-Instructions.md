@@ -3,7 +3,7 @@
 
 * Get setup to use Git with RStudio (selected/edited instructions from https://support.rstudio.com/hc/en-us/articles/200532077?version=1.1.453&mode=desktop):
   *  install Git using the appropriate method for your platform (probably Windows) here: http://git-scm.com/downloads
-  *  activate Git in RStudio on your system:
+  *  activate Git in RStudio on your system [note: if you have installed Git a long time ago, it would be good to update or install a new version]:
      * Open R Studio
      * Go to Global Options (from the Tools menu)
      * Click Git/SVN
