@@ -10,6 +10,7 @@
      * If necessary, enter the path for your Git executable file in the box provided
        * it is probably in a folder like:  c:\Users\YOURUSERNAME\AppData\Local\Programs\Git\bin
      * As far as I can tell, ignore the "SVN Executable" and “SSH RSA Key" boxes
+  * EXIT R and get back in
   * RStudio's version control features are tied to the use of Projects
   * Create a new project based our remote CCB GitHub repository
     * Create a new project
