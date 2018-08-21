@@ -1,1 +1,10 @@
-Welcome to the CACommunityBurden wiki!
+Welcome to the Community Community Burden of Disease wiki!
+
+Our plan is to grow this Wiki will instructions and other resource documents.
+
+For now we have:
+
+GitHub and RStudio Git-Instructions: https://github.com/mcSamuelDataSci/CACommunityBurden/wiki/CBD-GitHub-and-RStudio-Git-Instructions
+
+
+
