@@ -17,7 +17,8 @@
     * pull					
       * e.g: dataFrame %>% filter(variable1 == myValue) %>% pull(variable2)
 
-* styple example
+* styple example:
+
 `tags$head(tags$style(HTML('`
                                 `.skin-blue .main-header .logo {`
                                 `background-color: #3c8dbc;`
