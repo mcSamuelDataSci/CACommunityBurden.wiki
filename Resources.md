@@ -16,10 +16,11 @@
     * ungroup
     * pull					
       * e.g: dataFrame %>% filter(variable1 == myValue) %>% pull(variable2)
-
+* headtail(df)
 * glimpse(df)
       * like a transposed version of print: columns run down the page, and data runs across. This makes it possible to see every column in a data frame.
 
+* path
 
 * styple example:
 
