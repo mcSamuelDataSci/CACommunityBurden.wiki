@@ -1,3 +1,4 @@
+* bug tracker
 * home page graphic
 * infinity data fix
 * CALIFORNIA issue fix
