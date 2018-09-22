@@ -3,7 +3,7 @@
   - fix LA tract
 * 2011- 2015 everywhere
 * add SODH, and label with "per of community that...."
-  -hpi2, abovepoverty,  income,  bachelorsed,  insurance,  supermkts,  twoparents,  h20contam
+  - hpi2, abovepoverty,  income,  bachelorsed,  insurance,  supermkts,  twoparents,  h20contam
 * data suppression
 * It looks to me that they are since some of the values for ‘All Causes’ are less than the sum of A-E.  Also, the oDeaths column  does not equal the Ndeaths column for all rows in the Community CBB Work and Tract CCB.  I’ll continue to play with these sets to see if I notice anything else.
 * technical doc to Julie, Simran and Katey
