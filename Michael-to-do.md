@@ -1,3 +1,6 @@
+* home page graphic
+* infinity data fix
+* CALIFORNIA issue fix
 * Census tract work
   -remove "bad"
   - fix LA tract
