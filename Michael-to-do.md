@@ -1,4 +1,5 @@
 * download figure / data
+  * https://community.rstudio.com/t/examples-of-putting-downloadhandler-in-a-function/3993/4
 * bug tracker
 * home page graphic
 * infinity data fix
