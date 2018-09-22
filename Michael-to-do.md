@@ -1,3 +1,4 @@
+* download figure / data
 * bug tracker
 * home page graphic
 * infinity data fix
