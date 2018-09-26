@@ -51,8 +51,7 @@
     - Our mapping of age at death to YLL can be found on our GitHub site [here](https://github.com/mcSamuelDataSci/CACommunityBurden/blob/master/myCBD/myInfo/le.Map.xlsx).
   - Crude rates
     - All rates are expressed per 100,000 people based on the following calculations:
-
-100,000\*(number (e.g. deaths, potential years of life lost) / midyear population)
+      - 100,000\*(number (e.g. deaths, potential years of life lost) / midyear population)
     - Confidence intervals for crude rates are based on the pois.approx() function of the [R epitools package](https://github.com/cran/epitools).
   - Age adjusted rates
     - Age-adjusted rates are based on the &quot;direct&quot; method, using standard definitions and procedures. Great descriptions and the motivations for these methods can be found [here](https://www26.state.nj.us/doh-shad/sharedstatic/AgeAdjustedDeathRate.pdf), from the New Jersey Department of Health.
