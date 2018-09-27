@@ -2,6 +2,7 @@
 * all Zev GitHub communication
 * bug tracker
 * rurality added to system --> SDOH scatter plot
+* finish technical documentation
 * multi-plot to plotly?
 * download figure / data
   * https://community.rstudio.com/t/examples-of-putting-downloadhandler-in-a-function/3993/4
