@@ -1,3 +1,6 @@
+* tab text
+* all Zev GitHub communication
+* bug tracker
 * rurality added to system --> SDOH scatter plot
 * multi-plot to plotly?
 * download figure / data
@@ -6,7 +9,7 @@
 * home page graphic
 * infinity data fix
 * CALIFORNIA issue fix
-* bug tracker 
+ 
 * Census tract work
   -remove "bad"
   - fix LA tract
