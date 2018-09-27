@@ -1,4 +1,4 @@
-* tab text
+* Tab descriptions
 * all Zev GitHub communication
 * bug tracker
 * rurality added to system --> SDOH scatter plot
