@@ -1,6 +1,4 @@
-* post public
-* Tab descriptions
-* all Zev GitHub communication
+* fix/decide confidence intervals
 * bug tracker
 * rurality added to system --> SDOH scatter plot
 * finish technical documentation
