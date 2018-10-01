@@ -1,7 +1,4 @@
 * data suppression / "risky cause" suppression
-* Census tract work
-  -remove "bad"
-  - fix LA tract documentation
 * fix/decide confidence intervals
 * bug tracker
 * finish technical notes
@@ -11,6 +8,9 @@
 * CALIFORNIA issue fix
 * 2011- 2015 everywhere
 * review data cleaning issues
+* Census tract work
+  -remove "bad"
+  - fix LA tract documentation
 
 * download figure / data
   * https://community.rstudio.com/t/examples-of-putting-downloadhandler-in-a-function/3993/4
