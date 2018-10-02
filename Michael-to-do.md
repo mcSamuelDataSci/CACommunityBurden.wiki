@@ -6,7 +6,7 @@
 * bug tracker
 * finish technical notes
 * fix/decide confidence intervals
-
+<br>
 
 * 2011- 2015 everywhere
 * review data cleaning issues
