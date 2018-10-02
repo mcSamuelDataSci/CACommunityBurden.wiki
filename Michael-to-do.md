@@ -1,10 +1,11 @@
-* data suppression / "risky cause" suppression
-* fix/decide confidence intervals
+* data suppression / "risky cause" suppression / PLAN SPREADSHEET
+* community -> county KEEP same CAUSE
+* State Cut Points Explanation // State Cut Point Change?
+* NA / infinity fix
 * bug tracker
 * finish technical notes
+* fix/decide confidence intervals
 
-* infinity data fix
-* NA data fix
 * CALIFORNIA issue fix
 * 2011- 2015 everywhere
 * review data cleaning issues
