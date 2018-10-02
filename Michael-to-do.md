@@ -1,12 +1,13 @@
 * data suppression / "risky cause" suppression / PLAN SPREADSHEET
 * community -> county KEEP same CAUSE
+* CALIFORNIA issue fix --> zoom, rank, select California, --> Map
 * State Cut Points Explanation // State Cut Point Change?
 * NA / infinity fix
 * bug tracker
 * finish technical notes
 * fix/decide confidence intervals
 
-* CALIFORNIA issue fix
+
 * 2011- 2015 everywhere
 * review data cleaning issues
 * Census tract work
