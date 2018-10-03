@@ -1,4 +1,5 @@
 * data suppression / "risky cause" suppression / PLAN SPREADSHEET
+* edit app text; bring in from Word doc
 * community -> county KEEP same CAUSE
 * CALIFORNIA issue fix --> zoom, rank, select California, --> Map
 * State Cut Points Explanation // State Cut Point Change?
