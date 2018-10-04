@@ -29,7 +29,7 @@
     - For counties, population denominator data are based on [estimates from the California Department of Finances (DOF)](http://www.dof.ca.gov/Forecasting/Demographics/Estimates/), and are downloaded directly via API from the [State of California Open Data Portal](https://data.ca.gov/dataset/california-population-projection-county-age-gender-and-ethnicity).
 
 - GIS
-  - Boundary (or &quot;shape&quot;) files for the CBD were generated (as &quot;simple features&quot; objects, using the R sf package) using the tracts() function of the [R tigris package](https://github.com/walkerke/tigris), modified to be smaller using the ms\_simplify() function of R rmapshaper package, and with removal of physical islands of the west coast of some counties using a custom xxx function.
+  - Boundary (or &quot;shape&quot;) files for the CBD were generated using the tracts() function of the [R tigris package](https://github.com/walkerke/tigris), modified to be of smaller file size using the ms\_simplify() function of R rmapshaper package, and with removal of islands off the west coast of some counties using a custom island removal function.
   - Maps do not currently use any explicit projection, but easily could, and probably should, based on user input.
 
 - ICD-10 Mapping
