@@ -7,6 +7,8 @@
 * bug tracker
 * finish technical notes
 * fix/decide confidence intervals
+* new page of annotated relevant links
+* add CALEEP
 <br>
 
 * 2011- 2015 everywhere
