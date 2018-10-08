@@ -1,7 +1,9 @@
 * data suppression / "risky cause" suppression / PLAN SPREADSHEET
-
 * fix county - detail condition selected, then switch to community
-* CALIFORNIA issue fix --> zoom, rank, select California, --> Map
+
+* survey/testing plan
+* Internet site
+
 
 * State Cut Points Explanation // State Cut Point Change?
 * NA / infinity fix
@@ -12,7 +14,6 @@
 * add CALEEP
 <br>
 
-* 2011- 2015 everywhere
 * review data cleaning issues
 * Census tract work
   -remove "bad"
@@ -22,7 +23,5 @@
 * download figure / data
   * https://community.rstudio.com/t/examples-of-putting-downloadhandler-in-a-function/3993/4
   * https://www.youtube.com/watch?v=Y5arqZ9Bp0A
-* home page graphic
 * multi-plot to plotly?
 * Violence Prevention-like map showing above/below state average with statistical significance
-* add USALEEP LE tab
