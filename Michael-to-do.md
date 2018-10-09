@@ -1,5 +1,6 @@
 * data suppression / "risky cause" suppression / PLAN SPREADSHEET
 * fix county - detail condition selected, then switch to community
+* add MCS cut system
 
 * survey/testing plan
 * Internet site
