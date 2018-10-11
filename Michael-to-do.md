@@ -5,6 +5,7 @@
 * add MCS cut system
 * notes and instruction for county system deployment
 * .... State
+* add CA to county ranking
 
 * survey/testing plan
 * Internet site
