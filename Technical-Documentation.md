@@ -40,7 +40,7 @@
 
 - Census Tract Data Issues
   - Of the 8041 California census tracts in the 2010 Census "Tiger" files, five have zero land area (only water), and (not surprisingly...) have zero population and zero deaths. These tracts are excluded from CCB data processing and display.
-  - Of the remaining 8036 tracts, 12 have zero population and zero deaths. By definition, these tracts are excluded from all analyses, and will show values of "0" or missing for all measures in all maps. 
+  - Of the remaining 8036 tracts, 12 have zero population and zero deaths. By definition, these tracts are excluded from all analyses, and will show values of "0" or missing for all measures in all maps. These tracts are wholly comprised of industrial facilities, airports, or parks. 
   - Census tracts (and communities) where greater than 50 percent of the population live in congregant living quarters will noted with an &quot;\*&quot; on relevant maps and charts in an upcoming CCB release.  For some comparisons (e.g. of rates) these tracts could be removed from the larger geographies in which they are contained, based on user request.
   - During a detailed review of multiple data sources, we observed a number of instances where stated county of residence was not consistent with the census tract to which that death was geocoded. In these instances we recoded the county based on the address and subsequent geocode.
 
