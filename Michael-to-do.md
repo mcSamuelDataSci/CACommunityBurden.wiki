@@ -10,15 +10,21 @@
   - remove bad
   - fix LA tract documentation
   - Dave county recodes
-<br>
+
+***
+
 * survey/testing plan
 * Internet site
-<br>
+
+***
+
 * State Cut Points Explanation // State Cut Point Change?
 * research adj YLL rate confidence intervals
 * new page of annotated relevant links
 * add CALEEP
-<br>
+
+***
+
 * review data cleaning issues
 <br>
 * download figure / data
