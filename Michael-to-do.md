@@ -1,10 +1,13 @@
-* data trend analysis
-* data suppression / "risky cause" suppression / PLAN SPREADSHEET
+* update home page graphics and text format - fix technical page hyperlinks
+* suppress data per plan
+* instructions etc.
+  * cause list
+  * drop downs
+    * State Cut Points Explanation
+  * county system deployment
 * fix county - detail condition selected, then switch to community
+  * KEEP CA to county ranking
 * add MCS cut system
-* notes and instruction for county system deployment
-* .... State
-* add CA to county ranking
 * infinity fix
 * Finish census tract work
   - remove bad
@@ -18,7 +21,6 @@
 
 ***
 
-* State Cut Points Explanation // State Cut Point Change?
 * research adj YLL rate confidence intervals
 * new page of annotated relevant links
 * add CALEEP
