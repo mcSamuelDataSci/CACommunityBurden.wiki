@@ -1,14 +1,12 @@
-* zev
-* update home page graphics and text format - fix technical page hyperlinks
-* suppress data per plan
 * instructions etc.
   * cause list
   * drop downs
     * State Cut Points Explanation
   * county system deployment
+* update home page graphics and text format - fix technical page hyperlinks
+* suppress data per plan
 * fix county - detail condition selected, then switch to community
   * KEEP CA to county ranking
-* add MCS cut system
 * infinity fix
 * Finish census tract work
   - remove bad
@@ -21,7 +19,7 @@
 * Internet site
 
 ***
-
+* add MCS cut system
 * research adj YLL rate confidence intervals
 * new page of annotated relevant links
 * add CALEEP
