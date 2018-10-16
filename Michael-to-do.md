@@ -12,6 +12,8 @@
   - remove bad
   - fix LA tract documentation
   - Dave county recodes
+* cause by sex chart
+* bug tracker
 
 ***
 
