@@ -3,6 +3,7 @@
   * drop downs
     * State Cut Points Explanation
   * county system deployment
+* clean/fix all pop-up / hover / names
 * update home page graphics and text format - fix technical page hyperlinks
 * suppress data per plan
 * fix county - detail condition selected, then switch to community
