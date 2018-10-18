@@ -7,8 +7,6 @@
 * clean/fix all pop-up / hover / names
 * update home page graphics and text format - fix technical page hyperlinks
 * suppress data per plan
-* fix county - detail condition selected, then switch to community
-  * KEEP CA to county ranking
 * infinity fix
 * Finish census tract work
   - remove bad
