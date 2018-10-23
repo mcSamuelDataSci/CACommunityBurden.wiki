@@ -1,12 +1,10 @@
-* new tab with links to related sites
 * instructions etc.
+  * data suppression
   * cause list
   * drop downs
     * State Cut Points Explanation
-  * county system deployment
 * clean/fix all pop-up / hover / names
 * update home page graphics and text format - fix technical page hyperlinks
-* suppress data per plan
 * infinity fix
 * Finish census tract work
   - remove bad
@@ -14,6 +12,7 @@
   - Dave county recodes
 * cause by sex chart
 * bug tracker
+* plan WebEx
 
 ***
 
@@ -21,6 +20,7 @@
 * Internet site
 
 ***
+* new tab with links to related sites
 * add MCS cut system
 * research adj YLL rate confidence intervals
 * new page of annotated relevant links
