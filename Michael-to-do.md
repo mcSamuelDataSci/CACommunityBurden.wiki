@@ -1,7 +1,5 @@
 * instructions etc.
   * data suppression
-  * drop downs
-    * State Cut Points Explanation
 * harmonize cause list help and technical page description 
 * clean/fix all pop-up / hover / names
 * infinity fix
