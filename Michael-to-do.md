@@ -1,10 +1,9 @@
 * instructions etc.
   * data suppression
-  * cause list
   * drop downs
     * State Cut Points Explanation
+* harmonize cause list help and technical page description 
 * clean/fix all pop-up / hover / names
-* update home page graphics and text format - fix technical page hyperlinks
 * infinity fix
 * Finish census tract work
   - remove bad
