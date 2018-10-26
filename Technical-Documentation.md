@@ -34,10 +34,6 @@
 
 - ICD-10 Mapping
   - In the current version of the CBD project, only the single underlying cause of death ICD-10 code is used. A future release of the CBD may incorporate &quot;multiple cause of death&quot; codes for some conditions.
-
-
-- ICD-10 Mapping
-  - In the current version of the CBD project, only the single underlying cause of death ICD-10 code is used. A future release of the CBD may incorporate &quot;multiple cause of death&quot; codes for some conditions.
   - We based the hierarchal list of about 70 disease/injury conditions used in the CBD on a variant of the World Health Organization (WHO) global burden of disease condition list, modified to enhance the usefulness and applicability for U.S. public health priorities and programs. The hierarchy has three levels. The &quot;Top Level&quot; includes &quot;Infectious Diseases&quot;, &quot;Coronary Heart Disease&quot;, &quot;Cancer/Malignant Neoplasms&quot;, &quot;Other Chronic Conditions&quot;, and &quot;Injury&quot; as well as all causes combined. For data displayed at the census tract level, only this level of the hierarchy is included due to sample size and statistical reliability limitations. The next, &quot;Public Health&quot; level, splits each of these top levels into about 50 subcategories, and this is the default level for data/maps displayed at the community level. The final detailed level breaks a few of these Public Health level conditions down further, for the total of about 70 categories. All the levels are shown for data/maps displayed at the county level.
     - County:            Top Level, Public Health Level, Detail Level
     - Community:         Top Level, Public Health Level
