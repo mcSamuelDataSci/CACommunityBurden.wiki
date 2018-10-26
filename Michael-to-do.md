@@ -1,13 +1,10 @@
-* instructions etc.
-  * data suppression
-* harmonize cause list help and technical page description 
 * clean/fix all pop-up / hover / names
 * infinity fix
 * Finish census tract work
   - remove bad
   - fix LA tract documentation
   - Dave county recodes
-* cause by sex chart
+* cause by sex chart decition
 * bug tracker
 * plan WebEx
 
