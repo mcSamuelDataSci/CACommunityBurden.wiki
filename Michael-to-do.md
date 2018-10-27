@@ -1,10 +1,4 @@
-* clean/fix all pop-up / hover / names
-* infinity fix
-* Finish census tract work
-  - remove bad
-  - fix LA tract documentation
-  - Dave county recodes
-
+* ICD map hyper link
 
 ***
 
@@ -12,6 +6,10 @@
 * Internet site
 
 ***
+* Finish census tract work
+  - remove bad
+  - fix LA tract documentation
+  - Dave county recodes
 * new tab with links to related sites
 * add MCS cut system
 * research adj YLL rate confidence intervals
