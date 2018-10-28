@@ -1,9 +1,7 @@
-* ICD map hyper link
 
 ***
 
-* survey/testing plan
-* Internet site
+* CDPH Internet site
 
 ***
 * Finish census tract work
