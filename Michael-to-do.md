@@ -1,6 +1,7 @@
 
 ***
 * CHSI / Centers / Directorate plan
+* high-level "instruction" page
 * CDPH Internet site
 * bug tracker review plan
 * survey review plan
@@ -8,6 +9,7 @@
 
 ***
 * address high priority bugs
+* Ryan - track CCB use over time
 * Finish census tract work
   - remove bad
   - fix LA tract documentation
