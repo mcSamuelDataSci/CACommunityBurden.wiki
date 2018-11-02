@@ -1,15 +1,14 @@
-
 ***
 * CHSI / Centers / Directorate plan
 * high-level "instruction" page
-* CDPH Internet site
 * bug tracker review plan
 * survey review plan
 * OSHPD data plan
 
 ***
 * address high priority bugs
-* Ryan - track CCB use over time
+* Ryan - track CCB use over time (need more licence?)
+* MCS CDPH Internet form
 * Finish census tract work
   - remove bad
   - fix LA tract documentation
