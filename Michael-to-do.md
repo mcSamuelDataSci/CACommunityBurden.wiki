@@ -1,18 +1,22 @@
 
 ***
-
+* CHSI / Centers / Directorate plan
 * CDPH Internet site
+* bug tracker review plan
+* survey review plan
+* OSHPD data plan
 
 ***
+* address high priority bugs
 * Finish census tract work
   - remove bad
   - fix LA tract documentation
   - Dave county recodes
+* add life expectancy  / CALEEP
 * new tab with links to related sites
 * add MCS cut system
 * research adj YLL rate confidence intervals
-* new page of annotated relevant links
-* add CALEEP
+
 
 ***
 
