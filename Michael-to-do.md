@@ -1,15 +1,8 @@
-***
-* CHSI / Centers / Directorate plan
-* high-level "instruction" page
-* bug tracker review plan
-* survey review plan
-* OSHPD data plan
-
-***
+* Complete form for internet site
 * Clean code
 * address high priority bugs
 * set meeting with Neil
-* Ryan - track CCB use over time (need more licence?)
+* Ryan - track CCB use over time? (need more licence?)
 * MCS CDPH Internet form
 * Finish census tract work
   - remove bad
@@ -19,6 +12,13 @@
 * new tab with links to related sites
 * add MCS cut system
 * research adj YLL rate confidence intervals
+
+***
+* CHSI / Centers / Directorate plan
+* high-level "instruction" page
+* bug tracker review plan
+* survey review plan
+* OSHPD data plan
 
 
 ***
