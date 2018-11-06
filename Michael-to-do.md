@@ -1,7 +1,6 @@
 * Complete form for internet site
 * Clean code
 * address high priority bugs
-* set meeting with Neil
 * Ryan - track CCB use over time? (need more licence?)
 * MCS CDPH Internet form
 * Finish census tract work
