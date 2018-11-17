@@ -23,6 +23,7 @@ R
         * mean	
         * row_number (to get ranks within each group?)
     * ungroup
+    * gather
     * pull					
       * e.g: dataFrame %>% filter(variable1 == myValue) %>% pull(variable2)
 * headtail(df)
