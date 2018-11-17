@@ -1,5 +1,6 @@
+https://www.r-bloggers.com/r-code-best-practices/
 https://style.tidyverse.org/functions.html
-
+https://swcarpentry.github.io/r-novice-inflammation/06-best-practices-R/
 
 Use commented lines of - and = to break up your file into easily readable chunks.
 
