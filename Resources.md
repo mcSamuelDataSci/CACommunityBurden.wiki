@@ -55,7 +55,8 @@ R
   * easy path names with path()
   * getting name part and extension part from file names
      * junk <- dir_info(all=TRUE,recursive = TRUE)
-     * path_ext(junk$path)
+     * path_ext(junk$path)  path_file(junk$path)
+
 
 
 * haven - to read and write SAS
@@ -66,6 +67,13 @@ R
 * writelxl
 
 * map function in purrr -- learn this!
+
+* lubridate - for working with dates
+* stringr package - working with strings
+  * str_sub(vec,start,end)
+  * str_split
+  * str_detect - can use with regular expressions
+  * str_extract
 
 ***
 https://www.blueskystatistics.com/Default.asp
