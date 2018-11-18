@@ -7,30 +7,65 @@ Git
 ***
 R
 
+* looking at a data object
+  * summary()
+  * headtail(df)  head()  tail()
+  * glimpse(df)
+     * like a transposed version of print: columns run down the page, and data runs across. This makes it possible to see every column in a data frame.
+  * class() - what kind of object is it
+
+
 * tmap
   *  https://channel9.msdn.com/Events/useR-international-R-User-conferences/useR-International-R-User-2017-Conference/Exploring-and-presenting-maps-with-tmap
   *  color/palette issues: https://github.com/mtennekes/tmap/issues/181
+
 * start of tidyverse notes
   * dplyr
     * filter					
-    * select (columns/variables, can be used to order columns)					
+    * select (columns/variables, can be used to order columns)	
+       * starts_with(), ends_with(), contains()
+       * matches()
+       * num_range()
+       * one_of()
+       * everything()	
+    * rename			
     * mutate (add or alter columns/variable)			
-    * arrange (rows)					
+    * arrange (to sort by row values of one or more columns) - desc()	
+    * rename				
     * group_by					
       * summarize
         * n (count)
         * sum
         * mean	
         * row_number (to get ranks within each group?)
-    * ungroup
-    * gather
+    * ungroup (or data.frame() to remove groupings)
+    * count
+    * slice
+    * sample_n(), sample_frac()
+    * row_number()
     * pull					
       * e.g: dataFrame %>% filter(variable1 == myValue) %>% pull(variable2)
-* headtail(df)
-* glimpse(df)
-      * like a transposed version of print: columns run down the page, and data runs across. This makes it possible to see every column in a data frame.
+    * full_join, inter_join, left_join, right_join, semi_join, anti_join
 
-* path
+* tidyr
+  * gather
+  * spread
+
+* fs package
+  * easy path names with path()
+  * getting name part and extension part from file names
+     * junk <- dir_info(all=TRUE,recursive = TRUE)
+     * path_ext(junk$path)
+
+
+* haven - to read and write SAS
+
+* rvest for "web scraping"
+* magick for image processing
+
+* writelxl
+
+* map function in purrr -- learn this!
 
 ***
 https://www.blueskystatistics.com/Default.asp
