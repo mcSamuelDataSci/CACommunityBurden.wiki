@@ -30,3 +30,5 @@
 * multi-plot to plotly?
 * Violence Prevention-like map showing above/below state average with statistical significance
 * compare ACS pop roll up to DOF county pop data
+
+way more work!!!
