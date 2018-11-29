@@ -1,6 +1,7 @@
-* Complete form for internet site
 * Clean code
 * address high priority bugs
+  * add indicator for suppressed items
+  * state-based cutpoints help button needs centering
 * Ryan - track CCB use over time? (need more licence?)
 * MCS CDPH Internet form
 * Finish census tract work
@@ -10,13 +11,10 @@
 * add life expectancy  / CALEEP
 * new tab with links to related sites
 * add MCS cut system
-* research adj YLL rate confidence intervals
 
 ***
 * CHSI / Centers / Directorate plan
 * high-level "instruction" page
-* bug tracker review plan
-* survey review plan
 * OSHPD data plan
 
 
