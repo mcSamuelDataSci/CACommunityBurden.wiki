@@ -1,9 +1,11 @@
+* Ben/MCS SDOH Plan as GitHub Project
+* Prioritise Alameda items 
+
 * Clean code
 * address high priority bugs
   * add indicator for suppressed items
   * state-based cutpoints help button needs centering
 * Ryan - track CCB use over time? (need more licence?)
-* MCS CDPH Internet form
 * Finish census tract work
   - remove bad
   - fix LA tract documentation
