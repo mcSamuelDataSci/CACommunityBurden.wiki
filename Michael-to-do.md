@@ -1,5 +1,7 @@
 * Ben/MCS SDOH Plan as GitHub Project
-* Prioritise Alameda items 
+  * tables list
+* Prioritise Alameda items
+* send team list of good example home page help systems 
 
 * Clean code
 * address high priority bugs
