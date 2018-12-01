@@ -3,6 +3,17 @@
 * Prioritise Alameda items
 * send team list of good example home page help systems 
 * send list of all beta "feedback" to katey/julie
+* Clean code
+* address high priority bugs
+  * add indicator for suppressed items
+  * state-based cutpoints help button needs centering
+* Finish census tract work
+  - remove bad
+  - fix LA tract documentation
+  - Dave county recodes
+
+
+
 
 * Jim/Neal meeting?
   * review/test of "public" site?
@@ -10,15 +21,8 @@
 * Julie -- STD, HIV, TB programs, etc.
 
 
-* Clean code
-* address high priority bugs
-  * add indicator for suppressed items
-  * state-based cutpoints help button needs centering
 * Ryan - track CCB use over time? (need more licence?)
-* Finish census tract work
-  - remove bad
-  - fix LA tract documentation
-  - Dave county recodes
+
 * add life expectancy  / CALEEP
 * new tab with links to related sites
 * add MCS cut system
@@ -44,4 +48,10 @@
 
 * econ strategy session?!
 
+***
+
+* ACS quickfacts
+* data.census.gov
+
+***
 
