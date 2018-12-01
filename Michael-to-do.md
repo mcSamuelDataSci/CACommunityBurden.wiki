@@ -1,5 +1,3 @@
-* myra
-
 * Ben/MCS SDOH Plan as GitHub Project
   * tables list
 * Prioritise Alameda items
@@ -34,7 +32,7 @@
 ***
 
 * review data cleaning issues
-<br>
+
 * download figure / data
   *  https://community.rstudio.com/t/examples-of-putting-downloadhandler-in-a-function/3993/4
   *  https://www.youtube.com/watch?v=Y5arqZ9Bp0A
@@ -42,4 +40,8 @@
 * Violence Prevention-like map showing above/below state average with statistical significance
 * compare ACS pop roll up to DOF county pop data
 
-way more work!!!
+***
+
+* econ strategy session?!
+
+
