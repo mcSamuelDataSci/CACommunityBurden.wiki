@@ -13,14 +13,14 @@
   - Dave county recodes
 
 
-
+***
 
 * Jim/Neal meeting?
   * review/test of "public" site?
   * thoughts about posting real data / DDG
 * Julie -- STD, HIV, TB programs, etc.
 
-
+* plan for mcs regular review of bug tracker
 * Ryan - track CCB use over time? (need more licence?)
 
 * add life expectancy  / CALEEP
