@@ -1,7 +1,16 @@
+* myra
+
 * Ben/MCS SDOH Plan as GitHub Project
   * tables list
 * Prioritise Alameda items
 * send team list of good example home page help systems 
+* send list of all beta "feedback" to katey/julie
+
+* Jim/Neal meeting?
+  * review/test of "public" site?
+  * thoughts about posting real data / DDG
+* Julie -- STD, HIV, TB programs, etc.
+
 
 * Clean code
 * address high priority bugs
