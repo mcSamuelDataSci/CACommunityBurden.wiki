@@ -1,8 +1,9 @@
+*  Send Jim and Neil a note about ITSD approval for external environment
+*  Reach out to Ryan regarding launch of fake data
+
 * Ben/MCS SDOH Plan as GitHub Project
   * tables list
-* Prioritise Alameda items
 * send team list of good example home page help systems 
-* send list of all beta "feedback" to katey/julie
 * Clean code
 * address high priority bugs
   * add indicator for suppressed items
