@@ -5,7 +5,6 @@
   * styler package to update styles in a file: https://github.com/r-lib/styler
 
 
-
   * https://style.tidyverse.org/functions.html
   * https://swcarpentry.github.io/r-novice-inflammation/06-best-practices-R/
   * https://nicercode.github.io/guides/repeating-things/
