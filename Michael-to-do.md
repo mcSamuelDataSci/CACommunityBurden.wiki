@@ -1,5 +1,4 @@
 *  Send Jim and Neil a note about ITSD approval for external environment
-*  Reach out to Ryan regarding launch of fake data
 
 * Ben/MCS SDOH Plan as GitHub Project
   * tables list
