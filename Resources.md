@@ -60,7 +60,7 @@ R
 
 
 * haven - to read and write SAS
-
+* na.omit(dataFrame)  --> gives dataFrame excluding all rows that have any missing values
 * rvest for "web scraping"
 * magick for image processing
 
