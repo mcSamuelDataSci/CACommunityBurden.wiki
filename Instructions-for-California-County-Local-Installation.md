@@ -23,12 +23,7 @@ THIS SECTION NEEDS MORE INTRODUCTORY DETAIL SOON
   * Open /0.CBD/myUpstream/B2.process_California_raw_death_data.R
   * Use File -> Save As... to save your own version, replacing "California" with your CountyName 
   * EDIT /0.CBD/myUpstream/B2.process_CountyName_raw_death_data.R
-    * change XXX to location of local VRBS data file
-    * change XXX
-    * delete or comment out all lines in "California State Death Files (>2004) Section" (about lines...)
-    * un-comment out line in "California Local Health Jurisdiction Death File Section"
-    * delete or comment out all lines in "California State Death Files (2000-2001) Section"
-    * delete lines XXX, unless you want to have a data set with "fake" data to experiment with
-      * if so, edit line XXX to a smaller number
+    * Edit path to secure data in "Set Locations Etc" section  
+    * Edit variables in "EDIT for Local versus State installation" section 
   * Run this new file
   * Pray that it works
