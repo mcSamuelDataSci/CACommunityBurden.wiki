@@ -14,16 +14,35 @@
 
 * IF, planning to share local version via internet, sign up for shiny.io account (various pricing including free) or set up local Shiny server ($10K) 
 
-
-
 THIS SECTION NEEDS MORE INTRODUCTORY DETAIL SOON
 
 * From RStudio (or R or some other GUI)
+
   * Run /0.CBD/myUpstream/A1.install_packages.R
+
   * Open /0.CBD/myUpstream/B2.process_California_raw_death_data.R
-  * Use File -> Save As... to save your own version, replacing "California" with your CountyName 
-  * EDIT /0.CBD/myUpstream/B2.process_CountyName_raw_death_data.R
-    * Edit path to secure data in "Set Locations Etc" section  
-    * Edit variables in "EDIT for Local versus State installation" section 
-  * Run this new file
-  * Pray that it works
+     * Edit path at "# PROVIDE PATH FOR SECURE DATA HERE" with your own path 
+     * Edit variables in "EDIT for Local versus State installation" section 
+       * set state.installation to FALSE
+       * set local.installation to TRUE
+       * edit  "YOUR_DEATH_DATA_FILE_NAME_HERE.csv"
+     * Run this file
+     * Pray that it works
+
+  * Open /0.CBD/myUpstream/E1. make_death_datasets_for_app.R
+     *  Edit SecureDataFile to be your path/file
+     *  Run this file 
+     *  Again, cross your fingers...
+
+ * Open /0.CBD/myCBD/Global.R
+    *  edit subSite to TRUE
+    *  change the subsiteList as appropriate, e.g.
+       *  subsiteList <- c("Calaveras", "Fresno", "Kings", "Madera","Merced", "San Joaquin","Stanislaus","Tulare")
+       *  subsiteList   <- c("Santa Clara")
+    * change the subsiteName as appropriate, e.g.
+       *  subsiteName <- "San Joaquin Public Health Consortium Community Burden of Disease" 
+       *  subsiteName   <- "Santa Clara County CBD"
+    *  Run this file
+    *  Thing about your ancestors
+
+
