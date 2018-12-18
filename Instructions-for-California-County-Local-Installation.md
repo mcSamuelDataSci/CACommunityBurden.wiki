@@ -30,6 +30,7 @@ THIS SECTION NEEDS MORE INTRODUCTORY DETAIL SOON
      * Pray that it works
 
   * Open /0.CBD/myUpstream/E1. make_death_datasets_for_app.R
+     *  Edit subSite to TRUE
      *  Edit SecureDataFile to be your path/file
      *  Run this file 
      *  Again, cross your fingers...
