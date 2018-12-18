@@ -42,7 +42,7 @@ THIS SECTION NEEDS MORE INTRODUCTORY DETAIL SOON
     * change the subsiteName as appropriate, e.g.
        *  subsiteName <- "San Joaquin Public Health Consortium Community Burden of Disease" 
        *  subsiteName   <- "Santa Clara County CBD"
-    *  Run "Run App"
+    *  Click "Run App"
     *  Thing about something that makes you happy
 
 
