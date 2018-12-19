@@ -1,31 +1,36 @@
 #  DATA
 
-1 Diseases/Conditions
-
-2 Social Determinants of Health and Related
-
-3 Behaviors/Exposures
-
-4 Population/Demographic Data
 
  *  California-Specific
-     *  [Let's Get Healthy California](https://letsgethealthy.ca.gov/) 1,2,3
+     *  [Healthy Places Index](http://healthyplacesindex.org/map/) 1,2,3,4
+     *  [County Health Rankings](http://www.countyhealthrankings.org) 1,2,3,4
+     *  [Community Commons –  Community Health Needs Assessment](https://www.communitycommons.org/chna/ 1,2,3,5
+     *  [Let's Get Healthy California](https://letsgethealthy.ca.gov/) 1,2,4 
      *  [California Asthma Data](https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/CPE/Pages/CaliforniaBreathingCountyAsthmaProfiles.aspx)
+[Healthy Communities Index – CDPH Office of Health Equity](https://www.cdph.ca.gov/Programs/OHE/Pages/HCI-Meets-the-Basic-Needs-of-All-1-2.aspx) 1
+     *  [CalEnviroScreen – Cal EPA](https://oehha.ca.gov/calenviroscreen/report/calenviroscreen-30) 1,2
 
-
- * National/International with California Specific (A) or more granular California Data (B)
+     *  [California Cancer Data](https://www.cancer-rates.info/ca/) 1
+ * United States/International with California Specific (A) or more granular California Data (B)
    *  [City Health Dashboard](https://www.cityhealthdashboard.com/) 1,2,3 A,B
+   *  [500 Cities Project – CDC & Robert Wood Johnson Foundation](https://www.cdc.gov/500cities/
+)
+
+   *  [CDC Wonder - Multiple Data Sets/Systems](https://wonder.cdc.gov/)
+   *  [Social Vulnerability Indicators & Index - CDC](https://svi.cdc.gov/)
+   *  [Fatal Injury Visualization Tool -  CDC](https://wisqars-viz.cdc.gov/)
+   *  [US Census QuickFacts](https://www.census.gov/quickfacts/fact/table/US/PST045218) 4, A,B
+   *  [Deaths: Leading Causes for 2016, National Vital Statistics Reports, July 26, 2018](https://www.cdc.gov/nchs/data/nvsr/nvsr67/nvsr67_06.pdf)
    *  [Global Burden of Disease/IHME Data](http://ghdx.healthdata.org/gbd-results-tool)
    *  [Global Burden of Disease/IHME Visualization](http://vizhub.healthdata.org/gbd-compare/)
-   *  [CDC Wonder - Multiple Data Sets/Systems](https://wonder.cdc.gov/)
-   *  [The Social Vulnerability Index (SVI) -  ASTDR/CDC](https://svi.cdc.gov/)
-   *  [WISQARS Fatal Injury Visualization Tool -  CDC](https://wisqars-viz.cdc.gov/)
-   * [US Census QuickFacts](https://www.census.gov/quickfacts/fact/table/US/PST045218) 4, A,B
+
+1 Diseases/Conditions<br>2 Social Determinants of Health and Related<br>3 Behaviors/Exposures<br>4 Population/Demographic Data<br>5 Evidence-Based Policy/Interventions
 
 
 
+***
 
-
+# R and Shiny
 [Interactive plots in Shiny](https://rviews.rstudio.com/2018/09/20/shiny-r2d3/)
 
 (https://beta.rstudioconnect.com/content/3940/)
@@ -33,7 +38,7 @@
 
 
 
-[Deaths: Leading Causes for 2016, National Vital Statistics Reports, July 26, 2018](https://www.cdc.gov/nchs/data/nvsr/nvsr67/nvsr67_06.pdf)
+
 
 ***
 
@@ -41,4 +46,4 @@
 
 http://www.racecounts.org/california/
 
-https://www.cancer-rates.info/ca/
+
