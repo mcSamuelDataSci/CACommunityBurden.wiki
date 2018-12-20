@@ -1,4 +1,4 @@
-#  DATA
+##  Data Sources
 
  *  California Sub-County Focus
      *  [Healthy Places Index](http://healthyplacesindex.org/map/) 1,2,3,4
@@ -31,7 +31,7 @@
 
 ***
 
-# R and Shiny
+## R and Shiny Resources
 [Interactive plots in Shiny](https://rviews.rstudio.com/2018/09/20/shiny-r2d3/)
 
 (https://beta.rstudioconnect.com/content/3940/)
