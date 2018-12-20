@@ -1,17 +1,18 @@
 #  DATA
 
-
- *  California-Specific
+ *  California Sub-County Focus
      *  [Healthy Places Index](http://healthyplacesindex.org/map/) 1,2,3,4
      *  [County Health Rankings](http://www.countyhealthrankings.org) 1,2,3,4
-     *  [Community Commons –  Community Health Needs Assessment](https://www.communitycommons.org/chna/ 1,2,3,5
-     *  [Let's Get Healthy California](https://letsgethealthy.ca.gov/) 1,2,4 
-     *  [California Asthma Data](https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/CPE/Pages/CaliforniaBreathingCountyAsthmaProfiles.aspx)
-[Healthy Communities Index – CDPH Office of Health Equity](https://www.cdph.ca.gov/Programs/OHE/Pages/HCI-Meets-the-Basic-Needs-of-All-1-2.aspx) 1
+     *  [Community Commons –  Community Health Needs Assessment](https://www.communitycommons.org/chna/) 1,2,3,5
      *  [CalEnviroScreen – Cal EPA](https://oehha.ca.gov/calenviroscreen/report/calenviroscreen-30) 1,2
 
-     *  [California Cancer Data](https://www.cancer-rates.info/ca/) 1
- * United States/International with California Specific (A) or more granular California Data (B)
+ *  California-Specific
+      *  [Let's Get Healthy California](https://letsgethealthy.ca.gov/) 1,2,4 
+      *  [California Asthma Data](https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/CPE/Pages/CaliforniaBreathingCountyAsthmaProfiles.aspx)
+[Healthy Communities Index – CDPH Office of Health Equity](https://www.cdph.ca.gov/Programs/OHE/Pages/HCI-Meets-the-Basic-Needs-of-All-1-2.aspx) 1
+      *  [California Cancer Data](https://www.cancer-rates.info/ca/) 1
+ 
+* United States/International with California Specific (A) or California Sub-County Data (B)
    *  [City Health Dashboard](https://www.cityhealthdashboard.com/) 1,2,3 A,B
    *  [500 Cities Project – CDC & Robert Wood Johnson Foundation](https://www.cdc.gov/500cities/
 )
