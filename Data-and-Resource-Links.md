@@ -1,3 +1,8 @@
+##  Slick Health Data Visualization Sites
+*  [Global Burden of Disease/IHME Visualization](http://vizhub.healthdata.org/gbd-compare/)
+* [FiveThirtyEight - 35 Years Of American Death](https://projects.fivethirtyeight.com/mortality-rates-united-states/)
+
+
 ##  Data Sources
 
  *  California Sub-County Focus
@@ -23,7 +28,7 @@
    *  [US Census QuickFacts](https://www.census.gov/quickfacts/fact/table/US/PST045218) 4, A,B
    *  [Deaths: Leading Causes for 2016, National Vital Statistics Reports, July 26, 2018](https://www.cdc.gov/nchs/data/nvsr/nvsr67/nvsr67_06.pdf)
    *  [Global Burden of Disease/IHME Data](http://ghdx.healthdata.org/gbd-results-tool)
-   *  [Global Burden of Disease/IHME Visualization](http://vizhub.healthdata.org/gbd-compare/)
+  
 
 1 Diseases/Conditions<br>2 Social Determinants of Health and Related<br>3 Behaviors/Exposures<br>4 Population/Demographic Data<br>5 Evidence-Based Policy/Interventions
 
