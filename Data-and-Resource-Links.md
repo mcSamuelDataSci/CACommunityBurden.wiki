@@ -36,7 +36,7 @@
 
 
 
-[State Health Compare -- create customized reports for state-level health estimates](statehealthcompare.shadac.org)
+[State Health Compare -- create customized reports for state-level health estimates](http://statehealthcompare.shadac.org/)
 
 
 
