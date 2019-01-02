@@ -32,18 +32,18 @@
 
 1 Diseases/Conditions<br>2 Social Determinants of Health and Related<br>3 Behaviors/Exposures<br>4 Population/Demographic Data<br>5 Evidence-Based Policy/Interventions
 
+## To Sort
 
 
-***
+
+[State Health Compare -- create customized reports for state-level health estimates](statehealthcompare.shadac.org)
+
+
 
 ## R and Shiny Resources
 [Interactive plots in Shiny](https://rviews.rstudio.com/2018/09/20/shiny-r2d3/)
 
 (https://beta.rstudioconnect.com/content/3940/)
-
-
-
-
 
 
 ***
