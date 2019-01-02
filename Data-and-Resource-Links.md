@@ -21,6 +21,10 @@
    *  [City Health Dashboard](https://www.cityhealthdashboard.com/) 1,2,3 A,B
    *  [500 Cities Project – CDC & Robert Wood Johnson Foundation](https://www.cdc.gov/500cities/
 )
+      * [500 Cities methodology](https://www.cdc.gov/500cities/methodology.htm)
+
+
+
 
    *  [CDC Wonder - Multiple Data Sets/Systems](https://wonder.cdc.gov/)
    *  [Social Vulnerability Indicators & Index - CDC](https://svi.cdc.gov/)
