@@ -1,7 +1,7 @@
 ##  Slick Health Data Visualization Sites
 *  [Global Burden of Disease/IHME Visualization](http://vizhub.healthdata.org/gbd-compare/)
 * [FiveThirtyEight - 35 Years Of American Death](https://projects.fivethirtyeight.com/mortality-rates-united-states/)
-
+* [Race Count California - Advancement Project](http://www.racecounts.org/california/)
 
 ##  Data Sources
 
@@ -50,7 +50,7 @@
 
 
 
-http://www.racecounts.org/california/
+
 
 ## Health Data Reports
 
