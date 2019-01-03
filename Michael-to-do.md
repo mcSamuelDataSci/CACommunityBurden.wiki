@@ -1,3 +1,6 @@
+* revise system for public release
+  * suppress rates
+  * deploy 1.3 to all versions
 * address high priority bugs
   * add indicator for suppressed items
   * state-based cutpoints help button needs centering
