@@ -1,9 +1,5 @@
 *  Send Jim and Neil a note about ITSD approval for external environment
-
-* Ben/MCS SDOH Plan as GitHub Project
-  * tables list
 * send team list of good example home page help systems 
-* Clean code
 * address high priority bugs
   * add indicator for suppressed items
   * state-based cutpoints help button needs centering
@@ -14,24 +10,9 @@
 
 
 ***
-
-* Jim/Neal meeting?
-  * review/test of "public" site?
-  * thoughts about posting real data / DDG
 * Julie -- STD, HIV, TB programs, etc.
-
-* plan for mcs regular review of bug tracker
 * Ryan - track CCB use over time? (need more licence?)
-
-* add life expectancy  / CALEEP
-* new tab with links to related sites
 * add MCS cut system
-
-***
-* CHSI / Centers / Directorate plan
-* high-level "instruction" page
-* OSHPD data plan
-
 
 ***
 
@@ -47,11 +28,4 @@
 ***
 
 * econ strategy session?!
-
-***
-
-* ACS quickfacts
-* data.census.gov
-
-***
 
