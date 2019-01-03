@@ -24,7 +24,7 @@
    *  [CDC Wonder - Multiple Data Sets/Systems](https://wonder.cdc.gov/)
    *  [Social Vulnerability Indicators & Index - CDC](https://svi.cdc.gov/)
    *  [Fatal Injury Visualization Tool -  CDC](https://wisqars-viz.cdc.gov/)
-   *  [US Census QuickFacts](https://www.census.gov/quickfacts/fact/table/US/PST045218) 4, A,B
+   *  [US Census QuickFacts](https://www.census.gov/quickfacts) 4, A,B
    *  [US Census Bureau's new data exploration platform](https://data.census.gov/)
    *  [Deaths: Leading Causes for 2016, National Vital Statistics Reports, July 26, 2018](https://www.cdc.gov/nchs/data/nvsr/nvsr67/nvsr67_06.pdf)
    *  [Global Burden of Disease/IHME Data](http://ghdx.healthdata.org/gbd-results-tool)
