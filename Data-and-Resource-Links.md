@@ -34,6 +34,11 @@
 
 1 Diseases/Conditions<br>2 Social Determinants of Health and Related<br>3 Behaviors/Exposures<br>4 Population/Demographic Data<br>5 Evidence-Based Policy/Interventions
 
+
+## Methods and Concepts Related to Mortality Measures
+
+ * [An Introduction to Measures of Mortality Assessing Overall Health, Cause of Death Rankings, Health-Adjusted Life Expectancy, and Socioeconomic Conditions in Alameda County, California](https://www.acphd.org/media/482811/mofm.pdf)
+
 ## To Sort
 
 
