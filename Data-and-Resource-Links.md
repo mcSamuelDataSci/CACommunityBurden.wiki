@@ -37,7 +37,7 @@
 
 ## Methods and Concepts Related to Mortality Measures
 
- * [An Introduction to Measures of Mortality Assessing Overall Health, Cause of Death Rankings, Health-Adjusted Life Expectancy, and Socioeconomic Conditions in Alameda County, California](https://www.acphd.org/media/482811/mofm.pdf)
+ * [An Introduction to Measures of Mortality Assessing Overall Health, Cause of Death Rankings, Health-Adjusted Life Expectancy, and Socioeconomic Conditions in Alameda County, California](www.acphd.org/media/482811/mofm.pdf)
 
 ## To Sort
 
