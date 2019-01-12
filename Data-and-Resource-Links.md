@@ -55,7 +55,7 @@
 
 ***
 
-
+ * [showtext: Using Fonts More Easily in R Graphs](https://cran.rstudio.com/web/packages/showtext/vignettes/introduction.html)
 
 
 
