@@ -19,7 +19,7 @@
 [Healthy Communities Index - CDPH Office of Health Equity](https://www.cdph.ca.gov/Programs/OHE/Pages/HCI-Meets-the-Basic-Needs-of-All-1-2.aspx) 1
       *  [California Cancer Data](https://www.cancer-rates.info/ca/) 1
  
-* **United States/International with California Specific (A) or California Sub-County Data (B)**
+ * **United States/International with California Specific (A) or California Sub-County Data (B)**
    *  [City Health Dashboard](https://www.cityhealthdashboard.com/) 1,2,3; A, B
    *  [500 Cities Project – CDC & Robert Wood Johnson Foundation](https://www.cdc.gov/500cities/) 1, 2, 3; B
       * [500 Cities methodology](https://www.cdc.gov/500cities/methodology.htm)
@@ -49,6 +49,7 @@
  * [PORTRAIT OF PROMISE: The California Statewide Plan to Promote Health and Mental Health Equity; Office of Health Equity,California Department of Public Health, August 2015](https://www.cdph.ca.gov/Programs/OHE/CDPH%20Document%20Library/Accessible-CDPH_OHE_Disparity_Report_Final%20(2).pdf)
 
  * [The Landscape of Opportunity: Cultivating Health Equity in California; California Pan-Ethnic Health Network; 2012](https://cpehn.org/sites/default/files/resource_files/landscapeofopportunity2012.pdf)
+
 ## Methods and Concepts Related to Mortality Measures
 
  * [An Introduction to Measures of Mortality Assessing Overall Health, Cause of Death Rankings, Health-Adjusted Life Expectancy, and Socioeconomic Conditions in Alameda County, California](http://www.acphd.org/media/482811/mofm.pdf)
