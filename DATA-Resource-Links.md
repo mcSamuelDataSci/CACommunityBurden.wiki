@@ -10,13 +10,13 @@
  *  **California Sub-County Focus**
      *  [Healthy Places Index](http://healthyplacesindex.org/map/) 1,2,3,5
      *  [County Health Rankings](http://www.countyhealthrankings.org) 1,2,3,5
-     *  [Community Commons –  Community Health Needs Assessment](https://www.communitycommons.org/chna/) 1,2,3,5
-     *  [CalEnviroScreen – Cal EPA](https://oehha.ca.gov/calenviroscreen/report/calenviroscreen-30) 1,2, 3
+     *  [Community Commons - Community Health Needs Assessment](https://www.communitycommons.org/chna/) 1,2,3,5
+     *  [CalEnviroScreen - Cal EPA](https://oehha.ca.gov/calenviroscreen/report/calenviroscreen-30) 1,2, 3
 
  *  **California-Specific**
       *  [Let's Get Healthy California](https://letsgethealthy.ca.gov/) 1,2,3 
       *  [California Asthma Data](https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/CPE/Pages/CaliforniaBreathingCountyAsthmaProfiles.aspx)
-[Healthy Communities Index – CDPH Office of Health Equity](https://www.cdph.ca.gov/Programs/OHE/Pages/HCI-Meets-the-Basic-Needs-of-All-1-2.aspx) 1
+[Healthy Communities Index - CDPH Office of Health Equity](https://www.cdph.ca.gov/Programs/OHE/Pages/HCI-Meets-the-Basic-Needs-of-All-1-2.aspx) 1
       *  [California Cancer Data](https://www.cancer-rates.info/ca/) 1
  
 * **United States/International with California Specific (A) or California Sub-County Data (B)**
@@ -42,7 +42,7 @@
 
 
 ## Health Data Reports
- * [California’s County Health Status Profiles 2018; CDPH, Center for Health Statistics](https://www.cdph.ca.gov/Programs/CHSI/CDPH%20Document%20Library/CHSP-County%20Profiles%202018.pdf)
+ * [California's County Health Status Profiles 2018; CDPH, Center for Health Statistics](https://www.cdph.ca.gov/Programs/CHSI/CDPH%20Document%20Library/CHSP-County%20Profiles%202018.pdf)
    * [Data tables, etc.](https://www.cdph.ca.gov/Programs/CHSI/Pages/County-Health-Status-Profiles.aspx)
 
 
