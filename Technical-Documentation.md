@@ -1,7 +1,7 @@
 <div style = 'font-size:16px;font-weight: bold;font-family:"Times New Roman", Times, serif';>
 
 - Note regarding data suppression
-  - A number of steps have been taken to address data security issue, including aggregation of year into 5-year groups for data displayed at the community and census tract level, showing less granular cause of death data at more granular geographic levels, suppressing all measures for "strata" or "cells" where the corresponding number of deaths is <11, and excluding disaggregated data by sex for neonatal conditions.
+  - A number of steps have been taken to address data security issue, including 1) aggregation of year into 5-year groups for data displayed at the community and census tract level, 2) showing less granular cause of death data at more granular geographic levels, 3) suppressing all measures for "strata" or "cells" where the corresponding number of deaths is <11, and 4) excluding disaggregated data by sex for neonatal conditions. These procedures assure compliance with the California Health and Human Services Agency [Data De-Identification Guidelines](https://www.dhcs.ca.gov/dataandstats/Documents/DHCS-DDG-V2.0-120116.pdf)(DDG).
 
 - Note regarding YEAR or Year Group
   - At the County and State levels of geography, YEAR is the individual year of death, with current data from 2001 to 2017.  At the Community and Census Tract levels of geography, all data are displayed for the years 2013 to 2017 combined.  These years are combined for statistical stability, so that for these more granular levels of geography, the displayed data are still meaningful, and not just the result of random fluctuations.
