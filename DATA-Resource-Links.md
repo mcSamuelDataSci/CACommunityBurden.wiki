@@ -34,17 +34,16 @@
    *  [Better Data for Better Health --  'Collection' of Robert Wood Johnson Foundation sponsored HEALTH DATA RESOURCES sites](https://www.rwjf.org/en/library/collections/better-data-for-better-health.html) na
 
 
- *  **Tools ranking comparing indicators between and within US States**
-
+ * **Tools ranking comparing indicators between and within US States**
    *  [State Health Compare -- create customized reports for state-level health estimates](http://statehealthcompare.shadac.org/)
-
    *  [America’s Health Rankings](https://www.americashealthrankings.org/)
 
-
-
-
 **Primary Data Focus**<br>
-1 Diseases/Conditions<br>2 Social Determinants of Health and Related<br>3 Behaviors/Exposures<br>4 Population/Demographic Data<br>5 Evidence-Based Policy/Interventions
+    1 Diseases/Conditions<br>
+    2 Social Determinants of Health and Related<br>
+    3 Behaviors/Exposures<br>
+    4 Population/Demographic Data<br>
+    5 Evidence-Based Policy/Interventions<br>
 
 
 ## Health Data Reports
