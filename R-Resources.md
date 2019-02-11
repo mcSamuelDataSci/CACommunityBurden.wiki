@@ -93,4 +93,8 @@ https://www.blueskystatistics.com/Default.asp
 
  * [showtext: Using Fonts More Easily in R Graphs](https://cran.rstudio.com/web/packages/showtext/vignettes/introduction.html)
 
+## Study/Learn:
+Cairo -- https://www.rdocumentation.org/packages/Cairo/versions/1.5-9/topics/Cairo
+cowplot https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html
+
 
