@@ -60,7 +60,24 @@ R
 
 
 * haven - to read and write SAS
-* na.omit(dataFrame)  --> gives dataFrame excluding all rows that have any missing values
+
+* function to replace all NA values in a dataframe with, say 0
+
+`replace_missings <- function(x, replacement) {`
+  `is_miss <- is.na(x)`
+  `x[is_miss] <- replacement`
+  `message(sum(is_miss), " missings replaced by the value ", replacement)`
+  `x`
+`}`
+
+`dF <- replace_missings(dF, replacement = 0)`
+
+
+
+
+
+
+
 * rvest for "web scraping"
 * magick for image processing
 
