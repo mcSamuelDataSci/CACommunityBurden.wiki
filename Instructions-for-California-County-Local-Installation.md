@@ -34,26 +34,25 @@ LOCAL FILE MODIFICATION AND PROCESSING
 
   * Open /0.CBD/myUpstream/E1. make_death_datasets_for_app.R
      *  Edit subSite to TRUE (Line 23 or close)
-     *  Edit SecureDataFile to be the location/name of your processed secure death data; i.e. yourDrive/yourPath/cbdDat0FULL.R (Line 26 or near)
+     *  Edit SecureDataFile to be the location/name of your processed secure death data; i.e. yourDrive/yourPath/cbdDat0FULL.R (Line 26 or close)
+     *  Optionally edit the "criticalNumber" for data suppression (Line 46 or close)
      *  Run this file 
      *  Again, cross your fingers...
 
  * Open /0.CBD/myCBD/Global.R
-    *  edit subSite to TRUE
-    *  change the subsiteList as appropriate, e.g.
-       *  subsiteList <- c("Calaveras", "Fresno", "Kings", "Madera","Merced", "San Joaquin","Stanislaus","Tulare")
-       *  subsiteList   <- c("Santa Clara")
-    * change the subsiteName as appropriate, e.g.
-       *  subsiteName <- "San Joaquin Public Health Consortium Community Burden of Disease" 
-       *  subsiteName   <- "Santa Clara County CBD"
+    *  edit subSite to TRUE (line 34 or close)
+    *  change the subsite county(s) list "subsiteList" and name subsiteName and as appropriate (Lines 37-38 or close)
+    *  save all edited files
     *  Click "Run App"
     *  Thing about something that makes you happy
 
 
-Notes-
+***
+
+Cheat List to get Ready for Local Installation:
   *  Recent versions R and RStudio installed on a local machine
-  * Ability to install needed R packages on that machine (i.e. depends on the local environment, but this may required IT involvement)
+  *  Ability to install needed R packages on that machine (most users in most places appear to be able to load packages if R is loaded, but this may required IT involvement in unusual situations)
   *  Access to your county VRBIS data
-  *  An Excel or .csv file linking census tracts to "community names" IF you want "communities" defined as anything other than MSSA (Medical Service Study Areas)
+  *  An Excel or .csv file linking census tracts to "community names" **IF** you want "communities" defined as anything other than MSSA (Medical Service Study Areas)
   *  Ability to access GitHub from your environment
   *  Ideally, but not necessary, a GitHub account
