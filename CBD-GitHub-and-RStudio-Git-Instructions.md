@@ -4,13 +4,13 @@
 3.  Get setup to use Git with RStudio (selected/edited instructions from https://support.rstudio.com/hc/en-us/articles/200532077?version=1.1.453&mode=desktop):
     *  install Git using the appropriate method for your platform (probably Windows) here: http://git-scm.com/downloads
     *  activate Git in RStudio on your system [note: if you have installed Git a long time ago, it would be good to update or install a new version]:
-     * Open R Studio
-     * Go to Global Options (from the Tools menu)
-     * Click Git/SVN
-     * Click Enable version control interface for RStudio projects
-     * If necessary, enter the path for your Git executable file in the box provided
+       * Open R Studio
+       * Go to Global Options (from the Tools menu)
+       * Click Git/SVN
+       * Click Enable version control interface for RStudio projects
+       * If necessary, enter the path for your Git executable file in the box provided
        * it is probably in a folder like:  c:\Users\YOURUSERNAME\AppData\Local\Programs\Git\bin
-     * As far as I can tell, ignore the "SVN Executable" and “SSH RSA Key" boxes
+       * As far as I can tell, ignore the "SVN Executable" and “SSH RSA Key" boxes
 4. EXIT R and get back in
    * RStudio's version control features are tied to the use of Projects
    * Create a new project based our remote CCB GitHub repository
