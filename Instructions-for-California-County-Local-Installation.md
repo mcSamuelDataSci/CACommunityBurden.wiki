@@ -47,3 +47,10 @@ THIS SECTION NEEDS MORE INTRODUCTORY DETAIL SOON
     *  Thing about something that makes you happy
 
 
+Notes-
+  *  Recent versions R and RStudio installed on a local machine
+  * Ability to install needed R packages on that machine (i.e. depends on the local environment, but this may required IT involvement)
+  *  Access to your county VRBIS data
+  *  An Excel or .csv file linking census tracts to "community names" IF you want "communities" defined as anything other than MSSA (Medical Service Study Areas)
+  *  Ability to access GitHub from your environment
+  *  Ideally, but not necessary, a GitHub account
