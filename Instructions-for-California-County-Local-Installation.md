@@ -35,7 +35,7 @@ LOCAL FILE MODIFICATION AND PROCESSING
   * Open /0.CBD/myUpstream/E1. make_death_datasets_for_app.R
      *  Edit subSite to TRUE (Line 23 or close)
      *  Edit SecureDataFile to be the location/name of your processed secure death data; i.e. yourDrive/yourPath/cbdDat0FULL.R (Line 26 or close)
-     *  Optionally edit the "criticalNumber" for data suppression (Line 46 or close)
+     *  Optionally edit the "criticalNumber" for data suppression (Line 47 or close)
      *  Run this file 
      *  Again, cross your fingers...
 
