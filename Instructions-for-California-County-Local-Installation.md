@@ -56,3 +56,7 @@ Cheat List to get Ready for Local Installation:
   *  An Excel or .csv file linking census tracts to "community names" **IF** you want "communities" defined as anything other than MSSA (Medical Service Study Areas)
   *  Ability to access GitHub from your environment
   *  Ideally, but not necessary, a GitHub account
+
+
+https://digitaldrummerj.me/git-syncing-fork-with-original-repo/
+
