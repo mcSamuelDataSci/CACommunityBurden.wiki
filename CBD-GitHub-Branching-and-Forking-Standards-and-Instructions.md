@@ -1,3 +1,12 @@
+After merging a branch I'm able to delete the branch on remote. But they are still listed in the pop-up in RStudio. How can I delete them? https://community.rstudio.com/t/delete-branch-in-rstudio-pop-up/15465
+*  Have you already fetch the change from remote repository to local repository?
+*  git fetch should update but git fetch -p could be used to prune remote-tracking branches no longer on remote
+*  Then you may need to deleted local merged branch by hand with git branch -d <branch>.
+*  git branch --merged will show you the merged branch you can delete
+
+
+***
+
 
 *  https://datree.io/blog/top-10-github-best-practices/
 
