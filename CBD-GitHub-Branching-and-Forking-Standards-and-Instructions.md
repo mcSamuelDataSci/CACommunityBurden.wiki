@@ -1,3 +1,6 @@
+Deleting and Cleaning Up Local and Remote Branches
+
+https://stackoverflow.com/questions/2003505/how-do-i-delete-a-git-branch-locally-and-remotely
 
 ![image](https://user-images.githubusercontent.com/19944056/56009194-c8c7dc80-5c93-11e9-8eca-becef21c44df.png)
 
