@@ -1,10 +1,4 @@
-Git
-* git branch -D branchName
-* git branch -d branchName
-* git merge branchName
 
-
-***
 R
 
 * looking at a data object
