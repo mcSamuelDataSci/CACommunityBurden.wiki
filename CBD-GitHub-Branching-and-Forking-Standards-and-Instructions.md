@@ -5,6 +5,16 @@ https://stackoverflow.com/questions/2003505/how-do-i-delete-a-git-branch-locally
 ![image](https://user-images.githubusercontent.com/19944056/56009194-c8c7dc80-5c93-11e9-8eca-becef21c44df.png)
 
 ***
+Git
+* git branch -D branchName
+* git branch -d branchName
+* git merge branchName
+
+
+***
+
+
+***
 
 
 *  https://datree.io/blog/top-10-github-best-practices/
