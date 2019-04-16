@@ -2,6 +2,7 @@ Adding images to GitHub Wiki (or any other GitHub page)
 
 https://ardalis.com/add-images-easily-to-github
 
+***
 
 Deleting and Cleaning Up Local and Remote Branches
 
@@ -36,5 +37,3 @@ Have you read the Happy Git and Github for the useR e-book?: https://happygitwit
 
 Chapter 8 discusses Git clients, i.e. separate interfaces for doing Git commands (sort of like what we currently are doing via RStudio, but more organized and in a separate tool/program). Git Desktop is an example of a Git client, but this book strongly warns against using Git Desktop because apparently there are a lot of shortcomings, so that’s something to keep in mind. I used the Git client Sourcetree when I was learning the basics of how to use Git/Github and R, and there were some challenges getting it set up and linked with Git and R, but once I got past that hurdle, it was useful and easy to learn.
 
-
-***
