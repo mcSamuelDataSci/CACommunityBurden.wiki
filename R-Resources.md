@@ -1,6 +1,6 @@
 
-https://r-graphics.org/
-
+[R Graphics Cookbook, 2nd edition Winston Chang](https://r-graphics.org/)
+[R for Data Science, Garrett Grolemund Hadley Wickham](https://r4ds.had.co.nz/)
 
 
 R
