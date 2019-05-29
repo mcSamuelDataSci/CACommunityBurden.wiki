@@ -23,17 +23,17 @@ R
 
 * start of tidyverse notes
   * dplyr
-    * filter					
+    * filter (rows/observations)					
     * select (columns/variables, can be used to order columns)	
-       * starts_with(), ends_with(), contains()
-       * matches()
-       * num_range()
-       * one_of()
-       * everything()	
-    * rename			
+      * starts_with(): starts with a prefix
+      * ends_with(): ends with a prefix
+      * contains(): contains a literal string
+      * matches(): matches a regular expression
+      * num_range(): a numerical range like x01, x02, x03.
+      * one_of(): variables in character vector.
+      * everything(): all variable
     * mutate (add or alter columns/variable)			
     * arrange (to sort by row values of one or more columns) - desc()	
-    * rename				
     * group_by					
       * summarize
         * n (count)
@@ -41,6 +41,7 @@ R
         * mean	
         * row_number (to get ranks within each group?)
     * ungroup (or data.frame() to remove groupings)
+    * rename
     * count
     * slice
     * sample_n(), sample_frac()
