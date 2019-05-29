@@ -3,6 +3,9 @@
 
 [R for Data Science, Garrett Grolemund Hadley Wickham](https://r4ds.had.co.nz/)
 
+ggplot2
+
+* [Zev Ross Blog](http://zevross.com/blog/2014/08/04/beautiful-plotting-in-r-a-ggplot2-cheatsheet-3/)
 
 R
 
