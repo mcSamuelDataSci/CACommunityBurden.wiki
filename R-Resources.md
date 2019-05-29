@@ -6,6 +6,10 @@
 ggplot2
 
 * [Zev Ross Blog](http://zevross.com/blog/2014/08/04/beautiful-plotting-in-r-a-ggplot2-cheatsheet-3/)
+* Adding text to plot, e.g.:
+   * dat       <- data.frame(x = rnorm(5000, mean = 1, sd = 100), y = rnorm(5000, mean = 1, sd = 100))
+   * LabelData <- tibble(var1=c(-200,-600),var2=c(200,400), var3=c("HERE","THERE"))
+   * ggplot(dat , aes(x, y)) + geom_point(color="grey") + geom_text(data=LabelData,aes(var1,var2,label=var3))
 
 R
 
