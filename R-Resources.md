@@ -5,7 +5,11 @@ https://holtzy.github.io/Pimp-my-rmd/
 [R for Data Science, Garrett Grolemund Hadley Wickham](https://r4ds.had.co.nz/)
 
 ggplot2
+online version of work-in-progress 3rd edition of “ggplot2: elegant graphics for data analysis"
 * https://ggplot2-book.org/
+
+
+
 * [Zev Ross Blog](http://zevross.com/blog/2014/08/04/beautiful-plotting-in-r-a-ggplot2-cheatsheet-3/)
 * Adding text to plot, e.g.:
    * dat       <- data.frame(x = rnorm(5000, mean = 1, sd = 100), y = rnorm(5000, mean = 1, sd = 100))
