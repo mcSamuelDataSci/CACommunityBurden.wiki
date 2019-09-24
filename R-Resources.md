@@ -1,3 +1,17 @@
+
+*  library(summarytools)
+   * freq()   : frequency tables 
+   * ctable() : cross-tabulations
+   * descr() : descriptive statistics
+   * dfSummary() : data frame summaries
+
+
+***
+
+
+
+
+
 https://holtzy.github.io/Pimp-my-rmd/
 
 [R Graphics Cookbook, 2nd edition Winston Chang](https://r-graphics.org/)
