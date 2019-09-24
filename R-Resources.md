@@ -8,10 +8,45 @@
 
 ***
 
+* tidyr 
+  * missing value function
+    * drop_na()
+    * fill()
+    * replace_na()
+  * reshaping
+    * gather
+    * spread
+***
 
+* dplyr notes
+    * filter (rows/observations)					
+    * select (columns/variables, can be used to order columns)	
+      * starts_with(): starts with a prefix
+      * ends_with(): ends with a prefix
+      * contains(): contains a literal string
+      * matches(): matches a regular expression
+      * num_range(): a numerical range like x01, x02, x03.
+      * one_of(): variables in character vector.
+      * everything(): all variable
+    * mutate (add or alter columns/variable)			
+    * arrange (to sort by row values of one or more columns) - desc()	
+    * group_by					
+      * summarize
+        * n (count)
+        * sum
+        * mean	
+        * row_number (to get ranks within each group?)
+    * ungroup (or data.frame() to remove groupings)
+    * rename
+    * count
+    * slice
+    * sample_n(), sample_frac()
+    * row_number()
+    * pull					
+      * e.g: dataFrame %>% filter(variable1 == myValue) %>% pull(variable2)
+    * full_join, inter_join, left_join, right_join, semi_join, anti_join
 
-
-
+***
 https://holtzy.github.io/Pimp-my-rmd/
 
 [R Graphics Cookbook, 2nd edition Winston Chang](https://r-graphics.org/)
@@ -44,38 +79,6 @@ R
   *  https://channel9.msdn.com/Events/useR-international-R-User-conferences/useR-International-R-User-2017-Conference/Exploring-and-presenting-maps-with-tmap
   *  color/palette issues: https://github.com/mtennekes/tmap/issues/181
 
-* start of tidyverse notes
-  * dplyr
-    * filter (rows/observations)					
-    * select (columns/variables, can be used to order columns)	
-      * starts_with(): starts with a prefix
-      * ends_with(): ends with a prefix
-      * contains(): contains a literal string
-      * matches(): matches a regular expression
-      * num_range(): a numerical range like x01, x02, x03.
-      * one_of(): variables in character vector.
-      * everything(): all variable
-    * mutate (add or alter columns/variable)			
-    * arrange (to sort by row values of one or more columns) - desc()	
-    * group_by					
-      * summarize
-        * n (count)
-        * sum
-        * mean	
-        * row_number (to get ranks within each group?)
-    * ungroup (or data.frame() to remove groupings)
-    * rename
-    * count
-    * slice
-    * sample_n(), sample_frac()
-    * row_number()
-    * pull					
-      * e.g: dataFrame %>% filter(variable1 == myValue) %>% pull(variable2)
-    * full_join, inter_join, left_join, right_join, semi_join, anti_join
-
-* tidyr
-  * gather
-  * spread
 
 * fs package
   * easy path names with path()
