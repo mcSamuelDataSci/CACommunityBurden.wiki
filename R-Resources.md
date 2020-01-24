@@ -3,6 +3,8 @@
    * install.packages(shinyURL, repos=NULL,type="source")
 
 
+***
+
 *  library(summarytools)
    * freq()   : frequency tables 
    * ctable() : cross-tabulations
