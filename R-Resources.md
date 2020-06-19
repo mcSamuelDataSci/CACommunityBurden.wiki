@@ -1,3 +1,28 @@
+## R and Shiny Resources
+
+* https://education.rstudio.com/learn/beginner/
+
+* https://life-sciences-healthcare.youcanbook.me/
+
+
+ * [Interactive plots in Shiny](https://rviews.rstudio.com/2018/09/20/shiny-r2d3/)
+
+ * [R Shiny Tutorials](http://shiny.rstudio.com/tutorial/)
+
+
+ * [showtext: Using Fonts More Easily in R Graphs](https://cran.rstudio.com/web/packages/showtext/vignettes/introduction.html)
+
+## Study/Learn:
+Cairo -- https://www.rdocumentation.org/packages/Cairo/versions/1.5-9/topics/Cairo
+cowplot https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html
+
+
+
+
+
+
+
+
 *  using/reinstalling and old version of a package
    * shinyURL <- "https://cran.r-project.org/src/contrib/Archive/shiny/shiny_1.3.0.tar.gz"
    * install.packages(shinyURL, repos=NULL,type="source")
@@ -135,18 +160,4 @@ https://www.blueskystatistics.com/Default.asp
 
 
 ***
-
-## R and Shiny Resources
-
- * [Interactive plots in Shiny](https://rviews.rstudio.com/2018/09/20/shiny-r2d3/)
-
- * [R Shiny Tutorials](http://shiny.rstudio.com/tutorial/)
-
-
- * [showtext: Using Fonts More Easily in R Graphs](https://cran.rstudio.com/web/packages/showtext/vignettes/introduction.html)
-
-## Study/Learn:
-Cairo -- https://www.rdocumentation.org/packages/Cairo/versions/1.5-9/topics/Cairo
-cowplot https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html
-
 
