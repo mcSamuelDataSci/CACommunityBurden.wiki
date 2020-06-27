@@ -1,55 +1,5 @@
-## R and Shiny Resources
-
-* https://education.rstudio.com/learn/beginner/
-
-* https://life-sciences-healthcare.youcanbook.me/
-
-
- * [Interactive plots in Shiny](https://rviews.rstudio.com/2018/09/20/shiny-r2d3/)
-
- * [R Shiny Tutorials](http://shiny.rstudio.com/tutorial/)
-
-
- * [showtext: Using Fonts More Easily in R Graphs](https://cran.rstudio.com/web/packages/showtext/vignettes/introduction.html)
-
-## Study/Learn:
-Cairo -- https://www.rdocumentation.org/packages/Cairo/versions/1.5-9/topics/Cairo
-cowplot https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html
-
-
-
-
-
-
-
-
-*  using/reinstalling and old version of a package
-   * shinyURL <- "https://cran.r-project.org/src/contrib/Archive/shiny/shiny_1.3.0.tar.gz"
-   * install.packages(shinyURL, repos=NULL,type="source")
-
-
-***
-
-*  library(summarytools)
-   * freq()   : frequency tables 
-   * ctable() : cross-tabulations
-   * descr() : descriptive statistics
-   * dfSummary() : data frame summaries
-
-
-***
-
-* tidyr 
-  * missing value function
-    * drop_na()
-    * fill()
-    * replace_na()
-  * reshaping
-    * gather
-    * spread
-***
-
 * dplyr notes
+
     * filter (rows/observations)					
     * select (columns/variables, can be used to order columns)	
       * starts_with(): starts with a prefix
@@ -76,6 +26,65 @@ cowplot https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.h
     * pull					
       * e.g: dataFrame %>% filter(variable1 == myValue) %>% pull(variable2)
     * full_join, inter_join, left_join, right_join, semi_join, anti_join
+
+
+
+## R and Shiny Resources
+
+* https://education.rstudio.com/learn/beginner/
+
+* https://life-sciences-healthcare.youcanbook.me/
+
+
+ * [Interactive plots in Shiny](https://rviews.rstudio.com/2018/09/20/shiny-r2d3/)
+
+ * [R Shiny Tutorials](http://shiny.rstudio.com/tutorial/)
+
+
+ * [showtext: Using Fonts More Easily in R Graphs](https://cran.rstudio.com/web/packages/showtext/vignettes/introduction.html)
+
+## Study/Learn:
+Cairo -- https://www.rdocumentation.org/packages/Cairo/versions/1.5-9/topics/Cairo
+cowplot https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html
+
+
+
+***
+
+someone check these out:
+evaluate, digest, formatR, highR, yami, ropp, htmltools, catools, bitops, jasonlite, base64enc, rproject
+
+
+
+
+***
+
+
+
+*  using/reinstalling and old version of a package
+   * shinyURL <- "https://cran.r-project.org/src/contrib/Archive/shiny/shiny_1.3.0.tar.gz"
+   * install.packages(shinyURL, repos=NULL,type="source")
+
+
+***
+
+*  library(summarytools)
+   * freq()   : frequency tables 
+   * ctable() : cross-tabulations
+   * descr() : descriptive statistics
+   * dfSummary() : data frame summaries
+
+
+***
+
+* tidyr 
+  * missing value function
+    * drop_na()
+    * fill()
+    * replace_na()
+ 
+
+***
 
 ***
 https://holtzy.github.io/Pimp-my-rmd/
