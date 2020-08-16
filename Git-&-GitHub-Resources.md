@@ -1,3 +1,37 @@
+Rename a branch locally and then remotely
+ * Rename your local branch. If you are on the branch you want to rename: 
+   * git branch -m new-name. ...
+ * Delete the old-name remote branch and push the new-name local branch. 
+ * git push origin :old-name new-name [the :old-name is the same as –delete old-name]
+ *  ? Reset the upstream branch for the new-name local branch. git push origin -u new-name. ...
+
+<hr>
+
+Delete a remote GIT branch
+* To delete a remote branch you can use the following command:
+  * git push <remote_name> --delete <branch_name>
+  * git push origin --delete <branch_name>
+
+<hr>
+
+Steps to clear out the history of a git/github repository
+https://gist.github.com/stephenhardy/5470814
+
+* Remove the whole history 
+  * rm -rf .git
+* Recreate the repos from the current content only
+  * git init
+  * git add .
+  * git commit -m "Initial commit"
+* Push to the github remote repos ensuring you overwrite history
+  * git remote add origin <remote_name>
+  * git push -u --force origin master 
+    * OR USE git push --mirror --force
+
+
+<hr>
+
+
 Adding images to GitHub Wiki (or any other GitHub page)
 
 https://ardalis.com/add-images-easily-to-github
