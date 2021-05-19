@@ -1,6 +1,8 @@
 * dplyr notes
 
-    * filter (rows/observations)					
+    * filter (rows/observations)
+      * filter(between(varName,low,high))
+      * filter(near(varName,mid, tol=0.5))		
     * select (columns/variables, can be used to order columns)	
       * starts_with(): starts with a prefix
       * ends_with(): ends with a prefix
