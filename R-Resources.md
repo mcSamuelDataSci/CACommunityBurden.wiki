@@ -25,6 +25,7 @@
     * slice
     * sample_n(), sample_frac()
     * row_number()
+    * across [apply a function (or functions) across multiple specified columns]
     * pull					
       * e.g: dataFrame %>% filter(variable1 == myValue) %>% pull(variable2)
     * full_join, inter_join, left_join, right_join, semi_join, anti_join
