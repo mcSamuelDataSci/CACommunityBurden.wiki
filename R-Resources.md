@@ -1,3 +1,20 @@
+* janitor
+  * tabyl()
+  * clean_names()
+
+* dplyr - distinct()
+
+* R Markdown: The Definitive Guide:
+  * https://bookdown.org/yihui/rmarkdown/pdf-document.html
+
+* tidyselect  (https://tidyselect.r-lib.org/reference/language.html):
+  * starts_with() ends_with() contains() matches() num_range()  Select variables that match a pattern
+  * all_of() any_of()                                           Select variables from character vectors
+  * everything() last_col()                                     Select all variables or the last variable
+  * where()                                                     Select variables with a function
+
+
+
 * dplyr notes
 
     * filter (rows/observations)
