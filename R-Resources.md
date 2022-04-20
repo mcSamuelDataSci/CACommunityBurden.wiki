@@ -1,5 +1,5 @@
 * janitor
-  * tabyl()
+  * tabyl()  - https://cran.r-project.org/web/packages/janitor/vignettes/tabyls.html
   * clean_names()
 
 * dplyr - distinct()
