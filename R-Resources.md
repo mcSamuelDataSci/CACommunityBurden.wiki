@@ -4,6 +4,14 @@
 
 * dplyr - distinct()
 
+* ggpattern
+  * developing patterns https://cran.r-project.org/web/packages/ggpattern/vignettes/developing-patterns.html
+  * https://cran.r-project.org/web/packages/ggpattern/vignettes/patterns-points.html
+  * https://cran.r-project.org/web/packages/ggpattern/vignettes/patterns-stripes.html
+
+https://cran.r-project.org/web/packages/ggpattern/vignettes/developing-patterns.html
+
+
 * R Markdown: The Definitive Guide:
   * https://bookdown.org/yihui/rmarkdown/pdf-document.html
 
