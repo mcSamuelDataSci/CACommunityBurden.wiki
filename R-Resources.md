@@ -20,6 +20,7 @@ https://cran.r-project.org/web/packages/ggpattern/vignettes/developing-patterns.
   * all_of() any_of()                                           Select variables from character vectors
   * everything() last_col()                                     Select all variables or the last variable
   * where()                                                     Select variables with a function
+  * distinct()
 
 
 
