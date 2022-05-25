@@ -64,6 +64,10 @@ https://cran.r-project.org/web/packages/ggpattern/vignettes/developing-patterns.
 
 * https://life-sciences-healthcare.youcanbook.me/
 
+* https://swirlstats.com/
+
+* https://www.epirhandbook.com/en/
+
 
  * [Interactive plots in Shiny](https://rviews.rstudio.com/2018/09/20/shiny-r2d3/)
 
